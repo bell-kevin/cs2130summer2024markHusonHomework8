@@ -26,7 +26,7 @@ Recursion
 
 A recursive function/method is one that "calls itself."  From the perspective of a programming language, this means new parameters and local variables are created for the new call to the function, and the function behaves as if it is the only call to the function.  Each call to a function adds a "frame" of data to the stack area of memory.  This memory contains a return address, the address of the previous "frame" on the stack, and all the parameters and local variables.  One key thing about the stack is that is grows "down" in memory, that is things put on the stack are at lower addresses in memory.
 
-memory-stack.png
+![p](https://github.com/bell-kevin/cs2130summer2024markHusonHomework8/blob/main/stackPointer.PNG)
 
 Because each call produces a new stack "frame" the memory locations for parameters and variables are different for each call, allowing us to have a function call itself without overwriting needed memory information.
 
